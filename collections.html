@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Frontner</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Fonts CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epunda+Sans:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!--Navbar-->
+    <nav class="navbar">
+      <h2>Frontner</h2>
+
+      <div class="nav-links">
+        <p class="nav-link"><a href="index.html">Home</a></p>
+        <p class="nav-link"><a href="collections.html">Collections</a></p>
+        <p class="nav-link"><a href="contact.html">Contact</a></p>
+      </div>
+
+      <div class="nav-toggle">
+        <i class="fa-solid fa-bars" onclick="shownavbar()"></i>
+      </div>
+    </nav>
+
+    <!-- Side navbar -->
+    <div class="side-navbar">
+      <p style="text-align: right" onclick="closenavbar()">
+        <i class="fa-solid fa-xmark"></i>
+      </p>
+      <div class="side-nav-links">
+        <p class="side-nav-link"><a href="index.html">Home</a></p>
+        <p class="side-nav-link"><a href="collections.html">Collections</a></p>
+        <p class="side-nav-link"><a href="contact.html">Contact</a></p>
+      </div>
+    </div>
+
+    <!--products-->
+    <div class="products">
+      <form class="product-search">
+        <input type="text" placeholder="search" id="search" />
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </form>
+
+      <div class="product-container" id="product">
+        <div class="product-box">
+          <img
+            src="https://tse2.mm.bing.net/th/id/OIP.BInpLIep7BYbL6IQz7PYqgHaKB?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+            width="200px"
+            height="200px"
+          />
+          <p>Black shirt</p>
+        </div>
+        <div class="product-box">
+          <img
+            src="https://tse4.mm.bing.net/th/id/OIP.XqbR11jv2Gmhy3AF-UTg1wHaL7?r=0&w=996&h=1605&rs=1&pid=ImgDetMain&o=7&rm=3"
+            width="200px"
+            height="200px"
+          />
+          <p>white shirt</p>
+        </div>
+        <div class="product-box">
+          <img
+            src="https://img.freepik.com/premium-photo/blank-white-tshirt-male-model-mockup_687553-14727.jpg"
+            width="200px"
+            height="200px"
+          />
+          <p>Tshirt</p>
+        </div>
+        <div class="product-box">
+          <img
+            src="https://tse2.mm.bing.net/th/id/OIP.os7QHiv51d_cSAUkqkbJ4QHaKu?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+            width="200px"
+            height="200px"
+          />
+          <p>Pant</p>
+        </div>
+        <div class="product-box">
+          <img
+            src="https://tse1.explicit.bing.net/th/id/OIP.Vvw0BFDO8LdQCIiKh7UYDwHaJ4?r=0&w=1020&h=1360&rs=1&pid=ImgDetMain&o=7&rm=3"
+            width="200px"
+            height="200px"
+          />
+          <p>Black shirt</p>
+        </div>
+        <div class="product-box">
+          <img
+            src="https://tse4.mm.bing.net/th/id/OIP.m1Bk39V9t85ZwAAyj-m0RAHaJR?r=0&rs=1&pid=ImgDetMain&o=7&rm=3"
+            width="200px"
+            height="200px"
+          />
+          <p>white shirt</p>
+        </div>
+        <div class="product-box">
+          <img
+            src="https://cdn.shopify.com/s/files/1/0068/5152/products/black-v-neck-tee-no-nasties-organic-cotton-clothes_1080x.jpg?v=1664528151"
+            width="200px"
+            height="200px"
+          />
+          <p>Tshirt</p>
+        </div>
+        <div class="product-box">
+          <img
+            src="https://i.pinimg.com/736x/d1/98/9d/d1989d49809ba7f5bf94f5afce2415b7.jpg"
+            width="200px"
+            height="200px"
+          />
+          <p>Pant</p>
+        </div>
+      </div>
+    </div>
+
+    <!--Footer-->
+    <div class="footer">
+      <h1>Frontner</h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum, vero.
+      </p>
+      <p>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-facebook"></i>
+      </p>
+      <p>@Frontner89.com</p>
+    </div>
+
+    <script src="collections.js"></script>
+  </body>
+</html>

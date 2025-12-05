@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Frontner</title>
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Google Fonts CDN -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Epunda+Sans:ital,wght@0,300..900;1,300..900&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Font Awesome CDN -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+  </head>
+
+  <body>
+    <!--Navbar-->
+    <nav class="navbar">
+      <h2>Frontner</h2>
+
+      <div class="nav-links">
+        <p class="nav-link"><a href="index.html">Home</a></p>
+        <p class="nav-link"><a href="collections.html">Collections</a></p>
+        <p class="nav-link"><a href="contact.html">Contact</a></p>
+      </div>
+
+      <div class="nav-toggle">
+        <i class="fa-solid fa-bars" onclick="shownavbar()"></i>
+      </div>
+    </nav>
+
+    <!-- Side navbar -->
+    <div class="side-navbar">
+      <p style="text-align: right" onclick="closenavbar()">
+        <i class="fa-solid fa-xmark"></i>
+      </p>
+      <div class="side-nav-links">
+        <p class="side-nav-link"><a href="index.html">Home</a></p>
+        <p class="side-nav-link"><a href="collections.html">Collections</a></p>
+        <p class="side-nav-link"><a href="contact.html">Contact</a></p>
+      </div>
+    </div>
+
+  <!--contact-->
+    <div class="contact">
+      <h1>Contact:</h1>
+      <div class="contact-container">
+        <form>
+          <label>Name</label>
+          <input type="text">
+
+          <label>Email</label>
+          <input type="email">
+
+          <label>Message</label>
+          <input type="text">
+        </form>
+        <button>Submit</button>
+      </div>
+    </div>
+
+
+    <!--Footer-->
+    <div class="footer">
+      <h1>Frontner</h1>
+      <p>
+        Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum, vero.
+      </p>
+      <p>
+        <i class="fa-brands fa-instagram"></i>
+        <i class="fa-brands fa-twitter"></i>
+        <i class="fa-brands fa-facebook"></i>
+      </p>
+      <p>@Frontner89.com</p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>

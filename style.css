@@ -1,0 +1,251 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Epunda Sans", sans-serif;
+    font-optical-sizing: auto;
+}
+
+
+/*Navbar section*/
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px;
+    box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+}
+
+.nav-links {
+    display: flex;
+    column-gap: 20px;
+    color: darkblue;
+}
+
+.nav-links a:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+.nav-toggle {
+    display: none;
+}
+
+
+/*Side navbar*/
+
+.side-navbar {
+    background-color: #1D232C;
+    width: 30%;
+    height: 100%;
+    position: fixed;
+    top: 0;
+    left: -40%;
+    padding: 20px;
+    color: whitesmoke;
+    transition: 1s;
+}
+
+.side-nav-link {
+    margin-bottom: 20px;
+    font-size: large;
+}
+
+.side-nav-link:hover {
+    text-decoration: underline;
+    cursor: pointer;
+}
+
+
+/*Header section*/
+
+.header {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+    gap: 50px;
+}
+
+.header-btn {
+    background-color: black;
+    color: whitesmoke;
+    padding: 10px 20px 10px 20px;
+    border: none;
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+
+/*Service section*/
+
+.service {
+    padding: 20px;
+}
+
+.service-container-1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.service-container-2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    padding-top: 20px;
+}
+
+.service-container-2 div {
+    background-color: #F2F7F4;
+    padding: 15px;
+    border-radius: 5px;
+}
+
+
+/*New Arrival*/
+
+.new-arrival {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+
+.new-arrival-container {
+    position: relative;
+}
+
+.new-arrival-container button {
+    background-color: #F2F7F4;
+    padding: 10px 20px 10px 20px;
+    border: none;
+    border-radius: 10px;
+    position: absolute;
+    top: 60%;
+    left: 16%;
+}
+
+
+/*News section*/
+
+.news {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.news input {
+    width: 80vw;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+    border: 3px solid black;
+}
+
+.news button {
+    background-color: black;
+    color: #F2F7F4;
+    padding: 10px 15px 10px 15px;
+    border: none;
+    border-radius: 5px;
+}
+
+
+/*Footer*/
+
+.footer {
+    background-color: #1D232C;
+    color: whitesmoke;
+    padding: 30px;
+    margin-top: 15px;
+}
+
+                        /*Collections*/
+/*products*/
+.products{
+    margin-top: 20px;
+}
+.product-search{
+    display: flex;
+    width: 80%;
+    border: 2px solid black;
+    padding: 10px;
+    border-radius: 10px;
+    justify-content: space-between;
+    align-items:center;
+    margin: auto;
+}
+.product-search input{
+    border: none;
+    background-color: transparent;
+    width: 100%;
+}
+.product-search input:hover{
+    outline: none;
+}
+.product-container{
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+    gap: 10px;
+}
+.product-box{
+    text-align: center;
+    flex-basis: 20%;
+}
+.product-box img{
+    border-radius: 10px;
+}
+
+/*contact*/
+.contact{
+    margin-top: 20px;
+}
+.contact-container{
+    background-color: #1D232C;
+    width: 80%;
+    color: #F2F7F4;
+    padding: 50px;
+    margin-left: 5%;
+}
+.contact-container input{
+    width: 100%;
+    padding-bottom: 40px;
+    margin-bottom: 10px;
+}
+.contact-container input:hover{
+    outline: none;
+}
+.contact-container button{
+    padding: 8px 10px 8px 10px;
+    border: none;
+    border-radius: 5px;
+    margin-top: 10px;
+}
+.contact h1{
+    margin-left: 5%;
+}
+/*Media Query*/
+
+@media screen and (max-width:700px) {
+    .nav-toggle {
+        display: block;
+    }
+    .nav-links {
+        display: none;
+    }
+    .header-image {
+        display: none;
+    }
+    .service-container-1 {
+        display: none;
+    }
+    .service-container-2 {
+        flex-direction: column;
+    }
+}
